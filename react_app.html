@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <div class="load-page"></div>
+
+  <!-- load react and its web version -->
+  <script src="https://unpkg.com/supersimpledev@3.2.1/react.js"></script>
+  <script src="https://unpkg.com/supersimpledev@3.2.1/react-dom.js"></script>
+
+  <!-- load babel - to translate every code of react to js because the browser dont understand jsx but only js  -->
+  <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+
+  <script type="text/babel">
+
+    const page = (
+      <div>
+        <button>God did</button>
+        <p>They didnt believe in us</p>
+      </div>
+    );
+
+    const loadedPage = document.querySelector('.load-page');
+    ReactDOM.createRoot(loadedPage).render(page);
+  </script>  
+</body>
+</html>
